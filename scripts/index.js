@@ -29,12 +29,14 @@ function validarDesafio1(){
             mensagem.innerText = "Confirmado";
             mensagem.style.color = "green";
         } else {
-            // deu errado,senhas diferentes
+           
             mensagem.innerText = "Caracteres não conferem"
+            mensagem.style.color = "red";
         }
     } else {
-        // deu errado, quantidade de caracteres
+       
          mensagem.innerText = "Erro";
+         mensagem.style.color = "red";
     }
 
   
@@ -48,8 +50,10 @@ function validarDesafio2(){
     console.log(aluno.checked);
 if ( idade >= 60 || aluno.checked) {
     mensagem.innerText = "Desconto Aplicado";
+    mensagem.style.color = "green";
 } else {
     mensagem.innerText = "Não foi possível aplicar o desconto.";
+    mensagem.style.color = "red";
 }
     
     }
@@ -64,11 +68,14 @@ function validarDesafio3(){
 
 if ( idade > 0 && nomese.length > 0) {      
     mensagem.innerText = "Confirmado!"; 
+    mensagem.style.color = "green";
 } else if (nomese.length == 0) {
 mensagem.innerText = "Campo vazio.";
+mensagem.style.color = "red";
 }
 else {
 mensagem.innerText = "Idade Inválida.";
+mensagem.style.color = "red";
 }
             
 }
