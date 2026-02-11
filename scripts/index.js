@@ -15,4 +15,60 @@ function validar(){
         mensagem.innerText = "Inscrição negada. Idade mínimo: 16 anos";
         mensagem.style.color = "red";
     }
+
+}
+
+function validarDesafio1(){
+    const nome = document.getElementById("nome1").value;
+    const senha1 = document.getElementById("senha1").value;
+    const senha2 = document.getElementById("senha2").value;
+    const mensagem = document.getElementById("mensagem1");
+
+    if (senha1.length >= 8) {
+        if (senha1  == senha2) {
+            mensagem.innerText = "Confirmado";
+            mensagem.style.color = "green";
+        } else {
+            // deu errado,senhas diferentes
+            mensagem.innerText = "Caracteres não conferem"
+        }
+    } else {
+        // deu errado, quantidade de caracteres
+         mensagem.innerText = "Erro";
+    }
+
+  
+}
+
+function validarDesafio2(){
+    const nome = document.getElementById("nome2").value;
+    const idade = document.getElementById("idade2").value;
+    const aluno = document.getElementById("aluno");
+    const mensagem = document.getElementById("mensagem2");
+    console.log(aluno.checked);
+if ( idade >= 60 || aluno.checked) {
+    mensagem.innerText = "Desconto Aplicado";
+} else {
+    mensagem.innerText = "Não foi possível aplicar o desconto.";
+}
+    
+    }
+
+
+
+function validarDesafio3(){
+    const nome = document.getElementById("nome3").value;
+    const idade = document.getElementById("idade3").value;
+    const mensagem = document.getElementById("mensagem3");
+   const nomese = nome.replace(/\s/g, '');
+
+if ( idade > 0 && nomese.length > 0) {      
+    mensagem.innerText = "Confirmado!"; 
+} else if (nomese.length == 0) {
+mensagem.innerText = "Campo vazio.";
+}
+else {
+mensagem.innerText = "Idade Inválida.";
+}
+            
 }
